@@ -1,0 +1,15 @@
+PAKETLEME: 
+Gerekli paketleri yükle: pip install pyinstaller requests fastapi uvicorn psutil flet
+DOSYAYI OLUŞTURMA:
+Dosyayı oluştur. pyinstaller --noconsole --onefile --name="JARVIS" main.py
+AÇIKLAMA:
+--noconsole -> CMD'yi açmaması için.
+--onefile -> Birden fazla dosya varsa onu sadece bir .exe dosyasını paketler.
+--name="JARVIS" -> .exe dosyasının ismini JARVIS.exe yapar.
+main.py -> .exe dosyası açıldıında hangi .py dosyasını çalıştırılacağını seçer.
+                                    
+
+
+
+
+                                  BOL ŞANS
